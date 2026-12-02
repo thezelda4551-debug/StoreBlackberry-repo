@@ -1,2 +1,3 @@
 # StoreBlackberry-repo
-A repo for apk and bars for the blackberry 10 series 
+A store for BlackBerry 10 series 
+In dev maybe instable 
